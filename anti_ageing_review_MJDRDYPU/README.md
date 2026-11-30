@@ -23,6 +23,7 @@ folders without changing the historical revision archive.
 - `_manuscript_R1.md` and `_manuscript_R1_marked.md`: manuscript source and marked source.
 - `MJDRDYPU_AntiAgeing_*`: retained submission documents, title page, declarations, response, checklist, PRISMA checklist, reference audit, summary of changes, figures, and supplementary material.
 - `mjdrdypu_451_26_R3.pdf`: publisher author proof retained for reference; it is not treated as the reproducibility source.
+- `supplementary_final/`: final Supplementary Figures S1–S4 and Supplementary Tables S1–S9 as supplied to the journal with the author-proof corrections (one page per item, cited by permanent link in the article), plus the complete supplementary file (DOCX/PDF).
 - `proof_review/`: annotated proof PDF and the DOCX correction/confirmation record prepared for the publisher upload.
 - `config/`: search, review, source-registry, and meta-analysis configuration.
 - `data_raw/` and `data_processed/`: reproducibility snapshots and derived working data; intentionally excluded full-text caches are documented in `DATA_AVAILABILITY.md`.
